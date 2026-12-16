@@ -1,0 +1,25 @@
+components/upload/__tests__/uploadlist.test.tsx
+  s_dbd5943cd4c816::t_4d4c8a044f4409 2117-2187
+components/upload/Upload.tsx
+  s_dbd5943cd4c816::t_088eabca2da5b2 330-340,349,351
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "0fdf4c4b978c502a3aa7d2768ca310607020eb63",
+  "prompts": {},
+  "sessions": {
+    "s_dbd5943cd4c816": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "1830bef4-3fc7-43f2-b0a0-484f5414b17b",
+        "model": "antchat/GLM-5.3"
+      },
+      "human_author": "lh01217311 <lh01217311@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_088eabca2da5b2": 3,
+    "t_4d4c8a044f4409": 3
+  }
+}
