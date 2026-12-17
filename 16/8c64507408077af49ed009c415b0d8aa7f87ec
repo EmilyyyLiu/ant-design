@@ -1,0 +1,36 @@
+components/progress/__tests__/index.test.tsx
+  s_dbd5943cd4c816::t_0bb7b5a022515e 573-592
+  s_dbd5943cd4c816::t_c24c09fe63ed1b 593-594
+  s_3c7eb6a514d795::t_01918822c01af4 8
+components/progress/style/index.ts
+  s_dbd5943cd4c816::t_aeafc938d6d009 148,152-155
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "168c64507408077af49ed009c415b0d8aa7f87ec",
+  "prompts": {},
+  "sessions": {
+    "s_3c7eb6a514d795": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "s_3c7eb6a514d795",
+        "model": "unknown"
+      },
+      "human_author": "lh01217311 <lh01217311@antgroup.com>"
+    },
+    "s_dbd5943cd4c816": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "1830bef4-3fc7-43f2-b0a0-484f5414b17b",
+        "model": "antchat/GLM-5.3"
+      },
+      "human_author": "lh01217311 <lh01217311@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0bb7b5a022515e": 3,
+    "t_619f676502ae29": 3,
+    "t_b73aca96b8096e": 3
+  }
+}
