@@ -1,0 +1,25 @@
+components/layout/__tests__/dynamic-breakpoint.test.tsx
+  s_dbd5943cd4c816::t_b82c815dc8cd44 92-113
+components/layout/Sider.tsx
+  s_dbd5943cd4c816::t_9ccf6f9f9e5a29 135-138
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "a15a441c45d86123d4ebe9f516aa911cd340f408",
+  "prompts": {},
+  "sessions": {
+    "s_dbd5943cd4c816": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "1830bef4-3fc7-43f2-b0a0-484f5414b17b",
+        "model": "antchat/GLM-5.3"
+      },
+      "human_author": "lh01217311 <lh01217311@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_b82c815dc8cd44": 3,
+    "t_cce84e864bc901": 3
+  }
+}
