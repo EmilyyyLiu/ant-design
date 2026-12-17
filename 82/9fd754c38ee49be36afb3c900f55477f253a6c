@@ -1,0 +1,54 @@
+components/dropdown/__tests__/index.test.tsx
+  s_dbd5943cd4c816::t_ae4e1208e63f3c 176,179
+components/tooltip/__tests__/tooltip.test.tsx
+  s_dbd5943cd4c816::t_a8e6334e321d66 292-305
+components/_util/placements.ts
+  s_dbd5943cd4c816::t_a9fecb59b9c322 9-10,22-24,71-81,83
+  s_dbd5943cd4c816::t_e3ad3d47933aa1 82,84
+components/tooltip/demo/angular-placement-shift.tsx
+  s_dbd5943cd4c816::t_1013abf5a39475 1-2,4-35,37-40,42-44,46-51
+  s_dbd5943cd4c816::t_326dc07d47d456 3,36,41,45
+components/tooltip/demo/angular-placement-shift.md
+  s_dbd5943cd4c816::t_7f6dee53aada49 1-7
+components/_util/__tests__/placements.test.ts
+  s_dbd5943cd4c816::t_3764295f0391ce 2
+  s_dbd5943cd4c816::t_1c2ad9b5263fcf 61,68-80,86-89,97-100
+  s_dbd5943cd4c816::t_902d0c3772f5d3 16,19-30,36,38-39,57-60
+  s_dbd5943cd4c816::t_35730ec7c314be 1
+  s_dbd5943cd4c816::t_e1209bafe79295 81-85,90-96
+  s_dbd5943cd4c816::t_3f020218a38f88 62
+components/tooltip/__tests__/__snapshots__/demo-extend.test.ts.snap
+  s_dbd5943cd4c816::t_39c74f812c41b7 3-147,1725
+components/tooltip/__tests__/__snapshots__/demo.test.tsx.snap
+  s_dbd5943cd4c816::t_ef750fa5f65e37 3-79,726
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "829fd754c38ee49be36afb3c900f55477f253a6c",
+  "prompts": {},
+  "sessions": {
+    "s_dbd5943cd4c816": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "1830bef4-3fc7-43f2-b0a0-484f5414b17b",
+        "model": "antchat/GLM-5.3"
+      },
+      "human_author": "lh01217311 <lh01217311@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_1013abf5a39475": 3,
+    "t_1c2ad9b5263fcf": 3,
+    "t_2b05be427281bb": 3,
+    "t_326dc07d47d456": 3,
+    "t_35730ec7c314be": 3,
+    "t_3764295f0391ce": 3,
+    "t_608a0cf1f68c73": 3,
+    "t_7f6dee53aada49": 3,
+    "t_902d0c3772f5d3": 3,
+    "t_ae4e1208e63f3c": 3,
+    "t_c135d3769caca2": 3,
+    "t_e1209bafe79295": 3
+  }
+}
