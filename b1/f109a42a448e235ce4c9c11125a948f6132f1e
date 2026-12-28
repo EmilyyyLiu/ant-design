@@ -1,0 +1,25 @@
+components/cascader/index.zh-CN.md
+  s_dbd5943cd4c816::t_44371b6ef0899d 103
+components/cascader/index.en-US.md
+  s_dbd5943cd4c816::t_78d00477be4e76 102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "b1f109a42a448e235ce4c9c11125a948f6132f1e",
+  "prompts": {},
+  "sessions": {
+    "s_dbd5943cd4c816": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "1830bef4-3fc7-43f2-b0a0-484f5414b17b",
+        "model": "antchat/GLM-5.3"
+      },
+      "human_author": "lh01217311 <lh01217311@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_44371b6ef0899d": 26,
+    "t_78d00477be4e76": 26
+  }
+}
