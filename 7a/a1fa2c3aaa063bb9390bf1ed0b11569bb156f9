@@ -1,0 +1,36 @@
+components/menu/SubMenu.tsx
+  s_dbd5943cd4c816::t_434534d0c90bd3 32-33,37,42-44,53
+  s_dbd5943cd4c816::t_9745a20805877e 34-35,38-41
+  s_dbd5943cd4c816::t_7dfa425cb8a52e 67-68
+  s_dbd5943cd4c816::t_e87e780ddbd89b 71
+  s_dbd5943cd4c816::t_fcc4e686cd634b 36,65-66,69-70,72-74,95-96,101-102
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "7aa1fa2c3aaa063bb9390bf1ed0b11569bb156f9",
+  "prompts": {},
+  "sessions": {
+    "s_dbd5943cd4c816": {
+      "agent_id": {
+        "tool": "antcc",
+        "id": "1830bef4-3fc7-43f2-b0a0-484f5414b17b",
+        "model": "antchat/GLM-5.3"
+      },
+      "human_author": "lh01217311 <lh01217311@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_0180205dda596b": 30,
+    "t_104d0c649464ac": 30,
+    "t_1a612b1eeb1eab": 28,
+    "t_499e4891043cbf": 30,
+    "t_7dfa425cb8a52e": 30,
+    "t_7f451034f32adb": 30,
+    "t_9232cd9b6ee837": 30,
+    "t_9745a20805877e": 30,
+    "t_98f6297f0ba46a": 30,
+    "t_b2e3a7425cda83": 30,
+    "t_b49a637f6315b6": 30
+  }
+}
