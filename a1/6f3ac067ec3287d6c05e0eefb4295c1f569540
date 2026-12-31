@@ -1,0 +1,36 @@
+components/menu/demo/_semantic.tsx
+  s_3a79fd3bd45377::t_9b27605e9d32b3 60,62
+  s_3a79fd3bd45377::t_e00065e0eb9b31 180-182
+  s_3a79fd3bd45377::t_724b546fe829b6 29,31
+  s_3a79fd3bd45377::t_3836d4efeea1e2 47,49-51
+  s_3a79fd3bd45377::t_12be47a3fc8436 21,23
+  s_3a79fd3bd45377::t_e42bb8a7ad3514 22
+  s_3a79fd3bd45377::t_d0150f902c42f6 170-172
+components/menu/__tests__/__snapshots__/demo-semantic.test.tsx.snap
+  s_3a79fd3bd45377::t_7ffa24ecc5868e 887,985,1058,1083,1156,1249,1646,1744,1817,1842,1915
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.3",
+  "base_commit_sha": "a16f3ac067ec3287d6c05e0eefb4295c1f569540",
+  "prompts": {},
+  "sessions": {
+    "s_3a79fd3bd45377": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "9c1364ce-078f-4ad7-8786-f48694c977ea",
+        "model": "codefuse_official_channel/DeepSeek-V4.1-Flash-1214"
+      },
+      "human_author": "lh01217311 <lh01217311@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_12be47a3fc8436": 2,
+    "t_3836d4efeea1e2": 2,
+    "t_724b546fe829b6": 2,
+    "t_9b27605e9d32b3": 2,
+    "t_d0150f902c42f6": 2,
+    "t_e00065e0eb9b31": 2,
+    "t_e42bb8a7ad3514": 2
+  }
+}
